@@ -23,7 +23,7 @@ Once verified, forwarding becomes active and new messages to **yourname@yumoo.co
 
 ## Step 2 — Turn on Google 2‑Step Verification (2FA)
 App Passwords only work after you enable 2FA on your Google account.
-1. Go to **myaccount.google.com/security**.
+1. Go to **[myaccount.google.com/security](myaccount.google.com/security)**.
 2. Under **Signing in to Google**, click **2‑Step Verification** → **Get Started**.
 3. Follow the prompts. Recommended methods:
    - **Google Prompt** on your phone (easiest), or
@@ -36,7 +36,7 @@ When finished, 2FA is enabled.
 
 ## Step 3 — Generate a Google App Password
 You’ll use this special password in Gmail’s “Send mail as” setup (do **not** use your normal Google password).
-1. Go to **myaccount.google.com/apppasswords** (available only after 2FA is on).
+1. Go to **[myaccount.google.com/apppasswords](myaccount.google.com/apppasswords)** (available only after 2FA is on).
 2. If asked, sign in again.
 3. **Select app:** choose **Mail**.
 4. **Select device:** choose **Other (Custom name)** → enter `yumoo-smtp`.
